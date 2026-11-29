@@ -146,7 +146,9 @@ export default function GestionLocativePage() {
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
             <Link
-              href="/newsletter"
+              href="https://www.gestion-park.fr/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-[#1e3a5f] text-white font-semibold px-7 py-3.5 rounded-xl hover:bg-[#162d4a] transition-colors text-sm"
             >
               Essayer GestionPark
@@ -395,7 +397,9 @@ export default function GestionLocativePage() {
                 ))}
               </ul>
               <Link
-                href="/newsletter"
+                href="https://www.gestion-park.fr/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="block text-center bg-white border border-[#1e3a5f] text-[#1e3a5f] font-semibold px-6 py-3 rounded-xl hover:bg-blue-50 transition-colors text-sm"
               >
                 Commencer gratuitement
@@ -427,7 +431,9 @@ export default function GestionLocativePage() {
                 ))}
               </ul>
               <Link
-                href="/newsletter"
+                href="https://www.gestion-park.fr/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="block text-center bg-white text-[#1e3a5f] font-bold px-6 py-3 rounded-xl hover:bg-blue-50 transition-colors text-sm"
               >
                 Commencer gratuitement
@@ -563,7 +569,9 @@ export default function GestionLocativePage() {
             GestionPark centralise la gestion de vos boxes, loyers et locataires en un seul tableau de bord.
           </p>
           <Link
-            href="/newsletter"
+            href="https://www.gestion-park.fr/"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-white text-[#1e3a5f] font-bold px-8 py-3.5 rounded-xl hover:bg-blue-50 transition-colors text-sm"
           >
             Accéder à GestionPark
