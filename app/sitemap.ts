@@ -21,11 +21,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/outils/modele-contrat-commente`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.7 },
     { url: `${BASE_URL}/outils/suivi-locatif`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.7 },
     { url: `${BASE_URL}/outils/carte-analyses-locales`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/outils/generateur-bail`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.7 },
+    { url: `${BASE_URL}/outils/etat-des-lieux`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.7 },
     { url: `${BASE_URL}/outils/gestion-locative`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/a-propos`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.5 },
     { url: `${BASE_URL}/contact`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.4 },
     { url: `${BASE_URL}/mentions-legales`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.2 },
     { url: `${BASE_URL}/politique-confidentialite`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.2 },
+    { url: `${BASE_URL}/desinscription`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.1 },
   ];
 
   const villePages: MetadataRoute.Sitemap = villes.map((v) => ({
