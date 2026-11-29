@@ -121,7 +121,7 @@ export default function NewsletterPage() {
             ))}
           </div>
           <div className="mt-6 text-center">
-            <Link href="/articles" className="text-sm font-semibold text-blue-700 hover:underline">
+            <Link href="/analyses" className="text-sm font-semibold text-blue-700 hover:underline">
               Voir toutes les publications →
             </Link>
           </div>
