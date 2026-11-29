@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Calculateurs, checklists, modèles et guides pratiques pour analyser et gérer des espaces de stockage en France.",
 };
 
-const outils: { icon: string; title: string; description: string; features: string[]; status: string; href?: string }[] = [
+const outils: { icon: string; title: string; description: string; features: string[]; status: string; href?: string; badge?: string }[] = [
   {
     icon: "🧮",
     title: "Calculateur de rentabilité",
@@ -91,6 +91,7 @@ const outils: { icon: string; title: string; description: string; features: stri
     features: ["Tableau de bord & KPIs", "Import CSV bancaire", "Quittances PDF automatiques"],
     status: "Disponible",
     href: "/outils/gestion-locative",
+    badge: "Notre application",
   },
 ];
 
@@ -116,15 +117,22 @@ export default function OutilsPage() {
                 <div key={outil.title} className={`bg-white rounded-xl border shadow-sm p-6 h-full transition-all ${outil.href ? "border-slate-200 hover:border-blue-200 hover:shadow-md" : "border-slate-100"}`}>
                   <div className="flex items-start justify-between mb-3">
                     <span className="text-3xl">{outil.icon}</span>
-                    <span className={`text-xs font-medium px-2.5 py-1 rounded-full border ${
-                      outil.status === "Disponible"
-                        ? "bg-green-50 text-green-700 border-green-100"
-                        : outil.status === "En développement"
-                        ? "bg-blue-50 text-blue-700 border-blue-100"
-                        : "bg-slate-100 text-slate-500 border-slate-200"
-                    }`}>
-                      {outil.status}
-                    </span>
+                    <div className="flex items-center gap-2">
+                      {outil.badge && (
+                        <span className="text-xs font-semibold px-2.5 py-1 rounded-full border bg-indigo-50 text-indigo-700 border-indigo-100">
+                          {outil.badge}
+                        </span>
+                      )}
+                      <span className={`text-xs font-medium px-2.5 py-1 rounded-full border ${
+                        outil.status === "Disponible"
+                          ? "bg-green-50 text-green-700 border-green-100"
+                          : outil.status === "En développement"
+                          ? "bg-blue-50 text-blue-700 border-blue-100"
+                          : "bg-slate-100 text-slate-500 border-slate-200"
+                      }`}>
+                        {outil.status}
+                      </span>
+                    </div>
                   </div>
                   <h3 className="font-bold text-[#1a1a2e] text-base mb-2">{outil.title}</h3>
                   <p className="text-sm text-slate-600 leading-relaxed mb-4">{outil.description}</p>
