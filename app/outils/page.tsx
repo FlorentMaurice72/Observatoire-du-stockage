@@ -66,6 +66,24 @@ const outils: { icon: string; title: string; description: string; features: stri
     href: "/outils/carte-analyses-locales",
   },
   {
+    icon: "📄",
+    title: "Générateur de bail",
+    description:
+      "Générez un contrat de location personnalisé pour un garage, box ou cave. Renseignez les parties, le bien, le loyer et les conditions, puis imprimez ou exportez en PDF.",
+    features: ["Personnalisation complète", "Aperçu en temps réel", "Impression / export PDF"],
+    status: "Disponible",
+    href: "/outils/generateur-bail",
+  },
+  {
+    icon: "🔍",
+    title: "État des lieux",
+    description:
+      "Créez une fiche d'état des lieux d'entrée ou de sortie pour un espace de stockage. Évaluez chaque élément et générez un document imprimable signable.",
+    features: ["Entrée et sortie", "Grille par section", "Document imprimable"],
+    status: "Disponible",
+    href: "/outils/etat-des-lieux",
+  },
+  {
     icon: "⚙️",
     title: "GestionPark",
     description:
