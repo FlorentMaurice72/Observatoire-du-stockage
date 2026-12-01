@@ -54,41 +54,54 @@ img {
 }
 
 .prose-article h2 {
-  font-size: 1.5rem;
+  font-size: 1.375rem;
   font-weight: 700;
   color: #1a1a2e;
-  margin-top: 2.5rem;
+  margin-top: 2.75rem;
   margin-bottom: 1rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 2px solid #e2e8f0;
+  padding-left: 0.875rem;
+  border-left: 3px solid #1e3a5f;
 }
 
 .prose-article h3 {
-  font-size: 1.2rem;
+  font-size: 1.125rem;
   font-weight: 600;
   color: #1e3a5f;
-  margin-top: 1.75rem;
+  margin-top: 2rem;
   margin-bottom: 0.75rem;
 }
 
 .prose-article p {
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.375rem;
   color: #374151;
-  line-height: 1.8;
+  font-size: 1.0625rem;
+  line-height: 1.85;
 }
 
 .prose-article ul, .prose-article ol {
-  margin-bottom: 1.25rem;
-  padding-left: 1.5rem;
+  margin-bottom: 1.375rem;
+  padding-left: 1.25rem;
 }
 
 .prose-article li {
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.6rem;
   color: #374151;
-  line-height: 1.7;
+  font-size: 1.0625rem;
+  line-height: 1.75;
 }
 
 .prose-article strong {
   color: #1a1a2e;
   font-weight: 600;
+}
+
+.prose-article a {
+  color: #1e3a5f;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: #1e3a5f40;
+}
+
+.prose-article a:hover {
+  text-decoration-color: #1e3a5f;
 }

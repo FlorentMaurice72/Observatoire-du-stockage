@@ -3811,35 +3811,36 @@ export default async function ArticlePage({ params }: Props) {
 
       <article>
         {/* Fil d'Ariane + header */}
-        <header className="bg-white border-b border-slate-100 py-10 md:py-14">
+        <header className="relative bg-gradient-to-b from-white to-[#f7f9ff] border-b border-slate-100 py-12 md:py-16 overflow-hidden">
+          <div className="absolute top-0 left-0 right-0 h-0.5 bg-gradient-to-r from-[#1e3a5f] via-blue-400 to-transparent" />
           <div className="max-w-3xl mx-auto px-4 sm:px-6">
             {/* Breadcrumb */}
-            <nav className="flex items-center gap-2 text-sm text-slate-500 mb-6">
-              <Link href="/" className="hover:text-slate-700 transition-colors">Accueil</Link>
+            <nav className="flex items-center gap-2 text-xs text-slate-400 mb-8 font-medium uppercase tracking-wide">
+              <Link href="/" className="hover:text-slate-600 transition-colors">Accueil</Link>
               <svg className="w-3 h-3 text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
               </svg>
-              <Link href="/analyses" className="hover:text-slate-700 transition-colors">Analyses</Link>
+              <Link href="/analyses" className="hover:text-slate-600 transition-colors">Analyses</Link>
               <svg className="w-3 h-3 text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
               </svg>
               <CategoryBadge slug={article.category} linked={false} size="sm" />
             </nav>
 
-            <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-[#1a1a2e] leading-tight">
+            <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1a1a2e] leading-[1.1] tracking-tight">
               {article.title}
             </h1>
 
-            <p className="mt-4 text-base md:text-lg text-slate-600 leading-relaxed">
+            <p className="mt-5 text-lg text-slate-500 leading-relaxed max-w-2xl">
               {article.excerpt}
             </p>
 
-            <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-slate-500 border-t border-slate-100 pt-5">
-              <div className="flex items-center gap-1.5">
+            <div className="mt-8 flex flex-wrap items-center gap-4 text-sm text-slate-400 border-t border-slate-100 pt-6">
+              <div className="flex items-center gap-2">
                 <div className="w-7 h-7 rounded-full bg-[#1e3a5f] flex items-center justify-center text-white text-xs font-bold shrink-0">
                   O
                 </div>
-                <span className="font-medium text-slate-700">{article.author}</span>
+                <span className="font-medium text-slate-600">{article.author}</span>
               </div>
               <span className="text-slate-200 hidden sm:inline">·</span>
               <time dateTime={article.date} className="tabular-nums">{formatDate(article.date)}</time>
