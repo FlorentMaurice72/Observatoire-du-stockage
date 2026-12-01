@@ -137,27 +137,38 @@ export default function HomePage() {
       />
 
       {/* Hero */}
-      <section className="bg-white border-b border-slate-100">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 lg:py-28">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 bg-blue-50 border border-blue-100 text-blue-700 text-xs font-semibold uppercase tracking-widest px-3 py-1.5 rounded-full mb-8">
-              <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
+      <section className="relative bg-gradient-to-br from-white via-white to-[#eef2ff] border-b border-slate-100 overflow-hidden">
+        {/* Decorative background pattern */}
+        <div className="absolute inset-y-0 right-0 w-1/2 pointer-events-none hidden lg:flex items-center justify-end pr-8" aria-hidden="true">
+          <svg width="420" height="420" viewBox="0 0 420 420" fill="none" className="opacity-[0.07] text-[#1e3a5f]">
+            {Array.from({ length: 10 }).map((_, row) =>
+              Array.from({ length: 10 }).map((_, col) => (
+                <circle key={`${row}-${col}`} cx={col * 42 + 21} cy={row * 42 + 21} r="2.5" fill="currentColor" />
+              ))
+            )}
+            <rect x="0" y="0" width="420" height="420" rx="12" stroke="currentColor" strokeWidth="1.5" fill="none" strokeDasharray="6 4" />
+            <rect x="42" y="42" width="336" height="336" rx="8" stroke="currentColor" strokeWidth="1" fill="none" strokeDasharray="4 4" />
+          </svg>
+        </div>
+
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 lg:py-32">
+          <div className="max-w-2xl relative">
+            <div className="inline-flex items-center gap-2 bg-[#1e3a5f]/8 border border-[#1e3a5f]/12 text-[#1e3a5f] text-xs font-semibold uppercase tracking-widest px-3 py-1.5 rounded-full mb-8">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#1e3a5f]" />
               Média francophone de référence · Marché du stockage
             </div>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#1a1a2e] leading-[1.1] tracking-tight">
-              Observatoire{" "}
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-[#1a1a2e] leading-[1.05] tracking-tight">
+              Observatoire
+              <br />
               <span className="text-[#1e3a5f]">du Stockage</span>
             </h1>
-            <p className="mt-5 text-lg md:text-xl text-slate-500 font-medium leading-relaxed">
-              Analyser, investir et rentabiliser les espaces de stockage.
-            </p>
-            <p className="mt-4 text-base md:text-lg text-slate-600 leading-relaxed max-w-2xl">
-              Des analyses sérieuses sur le marché français des boxs, garages et entrepôts — pour les investisseurs, propriétaires et exploitants qui souhaitent comprendre avant d'agir.
+            <p className="mt-6 text-lg md:text-xl text-slate-600 leading-relaxed max-w-xl">
+              Analyses sérieuses sur le marché français des boxs, garages et entrepôts — pour investisseurs, propriétaires et exploitants qui souhaitent comprendre avant d'agir.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
               <Link
                 href="/analyses"
-                className="inline-flex items-center justify-center gap-2 bg-[#1e3a5f] text-white font-semibold px-6 py-3.5 rounded-xl hover:bg-[#162d4a] transition-colors"
+                className="inline-flex items-center justify-center gap-2 bg-[#1e3a5f] text-white font-semibold px-6 py-3.5 rounded-xl hover:bg-[#162d4a] transition-colors shadow-sm"
               >
                 Lire les analyses
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -166,7 +177,7 @@ export default function HomePage() {
               </Link>
               <Link
                 href="/newsletter"
-                className="inline-flex items-center justify-center gap-2 bg-white border-2 border-slate-200 text-slate-700 font-semibold px-6 py-3.5 rounded-xl hover:border-slate-300 hover:bg-slate-50 transition-colors"
+                className="inline-flex items-center justify-center gap-2 bg-white border border-slate-200 text-slate-700 font-semibold px-6 py-3.5 rounded-xl hover:border-slate-300 hover:bg-slate-50 transition-colors shadow-sm"
               >
                 S'inscrire à la newsletter
               </Link>
@@ -181,7 +192,7 @@ export default function HomePage() {
                 {editorialCommitments.map((c) => (
                   <span
                     key={c.label}
-                    className="inline-flex items-center gap-1.5 text-xs text-slate-600 bg-slate-50 border border-slate-200 px-3 py-1.5 rounded-full"
+                    className="inline-flex items-center gap-1.5 text-xs text-slate-600 bg-white/80 border border-slate-200 px-3 py-1.5 rounded-full shadow-sm"
                   >
                     <svg className="w-3 h-3 text-green-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />

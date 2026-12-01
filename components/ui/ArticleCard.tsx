@@ -59,24 +59,34 @@ export default function ArticleCard({ article, variant = "default" }: ArticleCar
   }
 
   return (
-    <Link href={`/analyses/${article.slug}`} className="group block bg-white rounded-xl border border-slate-100 shadow-sm hover:shadow-md transition-all duration-200 overflow-hidden">
-      {article.image && (
-        <div className="h-44 overflow-hidden">
+    <Link href={`/analyses/${article.slug}`} className="group flex flex-col bg-white rounded-xl border border-slate-100 shadow-sm hover:shadow-md hover:border-blue-100 transition-all duration-200 overflow-hidden">
+      {article.image ? (
+        <div className="h-44 overflow-hidden shrink-0">
           <img src={article.image} alt={article.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
         </div>
+      ) : (
+        <div className="h-1 bg-gradient-to-r from-[#1e3a5f] to-blue-400 shrink-0" />
       )}
-      <div className="p-5">
+      <div className="p-5 flex flex-col flex-1">
         <CategoryBadge slug={article.category} />
         <h3 className="mt-3 text-base font-bold text-[#1a1a2e] group-hover:text-blue-700 transition-colors leading-snug line-clamp-2">
           {article.title}
         </h3>
-        <p className="mt-2 text-sm text-slate-600 leading-relaxed line-clamp-3">
+        <p className="mt-2 text-sm text-slate-600 leading-relaxed line-clamp-3 flex-1">
           {article.excerpt}
         </p>
-        <div className="mt-4 flex items-center gap-3 text-xs text-slate-500">
-          <span>{formatDate(article.date)}</span>
-          <span>·</span>
-          <span>{article.readingTime} min</span>
+        <div className="mt-4 pt-4 border-t border-slate-50 flex items-center justify-between">
+          <div className="flex items-center gap-3 text-xs text-slate-400">
+            <span>{formatDate(article.date)}</span>
+            <span>·</span>
+            <span>{article.readingTime} min</span>
+          </div>
+          <span className="text-xs font-semibold text-blue-600 flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+            Lire
+            <svg className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M9 5l7 7-7 7" />
+            </svg>
+          </span>
         </div>
       </div>
     </Link>
