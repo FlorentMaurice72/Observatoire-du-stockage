@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/outils/modele-contrat-commente`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.7 },
     { url: `${BASE_URL}/outils/suivi-locatif`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.7 },
     { url: `${BASE_URL}/outils/carte-analyses-locales`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/analyses/logiciel-gestion-garage-box-comparatif`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.8 },
     { url: `${BASE_URL}/outils/calculateur-revision-loyer`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.8 },
     { url: `${BASE_URL}/outils/simulateur-fiscalite`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.8 },
     { url: `${BASE_URL}/outils/generateur-bail`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.7 },

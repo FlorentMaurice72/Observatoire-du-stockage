@@ -14,6 +14,19 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "logiciel-gestion-garage-box-comparatif",
+    title: "Logiciel de gestion pour garages et boxes : GestionPark vs BOXEL — quel outil choisir ?",
+    excerpt:
+      "GestionPark et BOXEL sont les deux principaux outils spécialisés pour les particuliers qui louent des garages, boxes ou caves. Leurs modèles économiques et leurs fonctionnalités diffèrent sur des points essentiels. Voici une comparaison objective pour choisir selon son profil.",
+    category: "exploitation",
+    date: "2026-12-01",
+    author: "Observatoire du Stockage",
+    readingTime: 7,
+    featured: false,
+    tags: ["logiciel", "gestion locative", "GestionPark", "BOXEL", "outils", "exploitation"],
+    image: "https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+  },
+  {
     slug: "diagnostic-performance-energetique-garage",
     title: "DPE et diagnostics immobiliers pour un garage : ce qui s'applique",
     excerpt:

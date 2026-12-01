@@ -3381,6 +3381,138 @@ const parkingExterieurVsGarageFermeContent = () => (
   </div>
 );
 
+const logicielGestionGarageBoxComparatifContent = () => (
+  <div className="prose-article">
+    <p className="text-lg text-slate-700 leading-relaxed font-medium border-l-4 border-[#1e3a5f] pl-4 my-6 bg-blue-50/50 py-3 rounded-r-lg">
+      Gérer quelques garages ou boxes à la main — tableur, virements à vérifier, quittances à rédiger — fonctionne jusqu'à un certain seuil. Au-delà de cinq ou six unités, les risques d'oubli augmentent et le temps investi devient difficile à justifier. Des outils spécialisés existent désormais pour ce segment, avec des positionnements très différents.
+    </p>
+
+    <h2 id="deux-segments">Deux segments, deux réalités</h2>
+    <p>
+      Le marché des outils de gestion pour les espaces de stockage se divise en deux catégories qui ne s'adressent pas aux mêmes profils.
+    </p>
+    <p>
+      D'un côté, les <strong>particuliers et petits investisseurs</strong> qui détiennent entre cinq et quarante unités — garages, boxes, caves — et cherchent un outil simple, accessible et sans engagement long. De l'autre, les <strong>opérateurs professionnels de centres de self-stockage</strong> — plusieurs dizaines à plusieurs centaines de boxes — qui ont besoin de fonctionnalités avancées : contrôle d'accès connecté, réservation en ligne, gestion multi-sites, conformité facture électronique.
+    </p>
+    <p>
+      Les outils destinés aux professionnels (EasySpace, BoxPilote, Kinnovis, Storagility) sont souvent facturés entre 100 et 200 € par mois et impliquent un accompagnement à l'implémentation. Ils dépassent largement les besoins — et le budget — d'un propriétaire individuel.
+    </p>
+    <p>
+      Cet article se concentre sur les outils pour particuliers, là où le choix est moins évident.
+    </p>
+
+    <h2 id="criteres">Ce qu'un outil de gestion doit couvrir</h2>
+    <p>
+      Pour un propriétaire de quelques garages ou boxes, les besoins fondamentaux sont les suivants :
+    </p>
+    <ul>
+      <li><strong>Suivi des loyers</strong> : savoir qui a payé, qui est en retard, sans fouiller ses e-mails ;</li>
+      <li><strong>Génération de quittances</strong> : produire un document PDF en quelques secondes ;</li>
+      <li><strong>Suivi des baux</strong> : dates d'échéance, durées, alertes de renouvellement ;</li>
+      <li><strong>Vision globale</strong> : taux d'occupation, revenus, dépenses, rentabilité par bien ;</li>
+      <li><strong>Simplicité d'utilisation</strong> : un outil qui ne nécessite pas de formation.</li>
+    </ul>
+    <p>
+      Certains outils ajoutent à cela l'import automatique des relevés bancaires, la gestion des dépôts de garantie, ou des rappels automatiques en cas d'impayé.
+    </p>
+
+    <h2 id="gestionpark">GestionPark</h2>
+    <p>
+      GestionPark est un outil conçu spécifiquement pour les propriétaires de boxes, garages et caves en location. Il se distingue par sa spécialisation : contrairement aux outils généralistes de gestion locative (qui pensent principalement aux appartements), GestionPark est construit autour des besoins propres à ce type d'actif.
+    </p>
+    <p>
+      Ses fonctionnalités principales incluent un tableau de bord de suivi des paiements, la génération de quittances PDF, un suivi des baux et de leur statut, ainsi qu'un import CSV bancaire qui permet de rapprocher automatiquement les virements reçus avec les loyers attendus — un gain de temps significatif à partir d'une dizaine d'unités.
+    </p>
+    <p>
+      GestionPark fonctionne sur abonnement payant, en français, et est hébergé en France. L'interface est entièrement en français.
+    </p>
+
+    <CalloutBox type="info">
+      GestionPark est disponible sur <strong>gestion-park.fr</strong>. L'Observatoire du Stockage présente cet outil de façon indépendante, sans relation commerciale avec son éditeur dans le cadre de cet article.
+    </CalloutBox>
+
+    <h2 id="boxel">BOXEL</h2>
+    <p>
+      BOXEL est un outil plus récent, positionné sur le même segment mais avec un modèle économique radicalement différent : l'accès à la plateforme est <strong>gratuit pour le propriétaire</strong>. BOXEL se rémunère en ajoutant des frais de service inclus dans le loyer, payés directement par le locataire. Le propriétaire reçoit l'intégralité de son loyer tel qu'il l'a fixé.
+    </p>
+    <p>
+      BOXEL propose également une <strong>page de réservation en ligne</strong> pour chaque propriétaire — les locataires peuvent voir les unités disponibles, faire une demande et signer en ligne. C'est une fonctionnalité que GestionPark ne propose pas, et qui peut être utile pour les propriétaires qui renouvellent régulièrement leurs locataires.
+    </p>
+    <p>
+      En revanche, BOXEL est d'abord conçu en anglais. L'interface locataire et les documents générés peuvent ne pas correspondre aux usages attendus dans le contexte locatif français.
+    </p>
+
+    <CalloutBox type="vigilance">
+      Le modèle "gratuit pour le propriétaire" de BOXEL implique que des frais de service sont ajoutés au loyer et supportés par le locataire. Selon le niveau de ces frais et le marché local, cela peut influencer l'attractivité de votre offre. Renseignez-vous sur leur montant avant de migrer vos locations sur la plateforme.
+    </CalloutBox>
+
+    <h2 id="comparaison">Tableau comparatif</h2>
+
+    <div className="my-6 overflow-x-auto">
+      <table className="w-full text-sm border-collapse">
+        <thead>
+          <tr className="bg-[#1e3a5f] text-white">
+            <th className="text-left p-3 rounded-tl-lg font-semibold">Critère</th>
+            <th className="text-center p-3 font-semibold">GestionPark</th>
+            <th className="text-center p-3 rounded-tr-lg font-semibold">BOXEL</th>
+          </tr>
+        </thead>
+        <tbody>
+          {[
+            ["Spécialisé box / garages", "✅ Oui", "✅ Oui"],
+            ["Prix pour le propriétaire", "Abonnement mensuel", "Gratuit"],
+            ["Frais sur locataires", "Non", "Oui (ajoutés au loyer)"],
+            ["Import bancaire CSV", "✅ Oui", "Non précisé"],
+            ["Quittances PDF automatiques", "✅ Oui", "✅ Oui"],
+            ["Réservation en ligne", "Non", "✅ Oui"],
+            ["Langue de l'interface", "Français", "Anglais (principal)"],
+            ["Hébergement", "France", "Non précisé"],
+            ["Tableau de bord & KPIs", "✅ Oui", "✅ Oui"],
+          ].map(([critere, gp, bx], i) => (
+            <tr key={critere} className={i % 2 === 0 ? "bg-white" : "bg-[#f8f9fa]"}>
+              <td className="p-3 font-medium text-[#1a1a2e] border-b border-slate-100">{critere}</td>
+              <td className="p-3 text-center border-b border-slate-100">{gp}</td>
+              <td className="p-3 text-center border-b border-slate-100">{bx}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="quel-outil-choisir">Quel outil choisir selon son profil ?</h2>
+    <p>
+      Il n'existe pas de réponse universelle. Les deux outils répondent à des logiques différentes.
+    </p>
+    <p>
+      <strong>GestionPark convient mieux</strong> si vous gérez un parc stable de plusieurs unités, que vous souhaitez un outil en français avec un suivi financier intégré (import bancaire, rapprochement des paiements), et que vous êtes prêt à payer un abonnement pour gagner en fiabilité et en gain de temps.
+    </p>
+    <p>
+      <strong>BOXEL convient mieux</strong> si vous cherchez à tester un outil sans engagement financier immédiat, si vous renouvelez régulièrement vos locataires et souhaitez une page de réservation en ligne, ou si votre parc est encore limité et que le coût d'un abonnement est difficile à justifier.
+    </p>
+
+    <CalloutBox type="retenir" title="Ce qu'il faut retenir">
+      Pour un particulier qui débute ou qui gère un parc limité, les deux outils couvrent les besoins essentiels. BOXEL réduit la barrière à l'entrée avec son modèle gratuit pour le propriétaire ; GestionPark mise sur la spécialisation française et les fonctionnalités de suivi financier. L'un et l'autre valent l'essai avant de s'engager. Si vous gérez aussi des logements (appartements, maisons), un outil généraliste comme Rentila ou Brik peut compléter l'ensemble.
+    </CalloutBox>
+
+    <h2 id="outils-professionnels">Et pour les opérateurs de centres de self-stockage ?</h2>
+    <p>
+      Pour les exploitants de centres professionnels avec des dizaines à des centaines de boxes, les outils décrits ci-dessus ne suffiront pas. D'autres plateformes existent sur ce segment : EasySpace (français, 139 €/mois, contrôle d'accès connecté, facture électronique), BoxPilote (français, plus de 150 centres équipés), Kinnovis (autrichien, présent en France) ou Storagility (français, hébergement sécurisé).
+    </p>
+    <p>
+      Ces outils supposent un volume suffisant pour justifier leur coût et une intégration plus approfondie avec les systèmes d'accès physique aux boxes. Ils dépassent le cadre de cet article, qui se concentre sur les particuliers et petits investisseurs.
+    </p>
+
+    <div className="mt-8 pt-6 border-t border-slate-100">
+      <h3 className="text-sm font-bold text-slate-700 mb-3">Pour aller plus loin</h3>
+      <ul className="space-y-1">
+        <li className="text-xs text-slate-500">→ gestion-park.fr — GestionPark, outil de gestion pour boxes et garages</li>
+        <li className="text-xs text-slate-500">→ boxel.fr — BOXEL, plateforme de gestion locative pour boxes et garages</li>
+        <li className="text-xs text-slate-500">→ easyspace-storage.com — EasySpace, logiciel pour opérateurs de self-stockage professionnel</li>
+      </ul>
+    </div>
+  </div>
+);
+
 // ── Page component ──────────────────────────────────────────────────────────────
 
 export default async function ArticlePage({ params }: Props) {
@@ -3764,6 +3896,7 @@ export default async function ArticlePage({ params }: Props) {
                     "revente-lot-garages-valorisation": reventeLotGaragesValorisationContent,
                     "etat-des-lieux-garage": etatDesLieuxGarageContent,
                     "parking-exterieur-vs-garage-ferme": parkingExterieurVsGarageFermeContent,
+                    "logiciel-gestion-garage-box-comparatif": logicielGestionGarageBoxComparatifContent,
                   };
                   const renderContent = contentMap[slug];
                   return renderContent ? renderContent() : (
