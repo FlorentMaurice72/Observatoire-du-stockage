@@ -66,6 +66,24 @@ const outils: { icon: string; title: string; description: string; features: stri
     href: "/outils/carte-analyses-locales",
   },
   {
+    icon: "📈",
+    title: "Révision de loyer IRL / ICC",
+    description:
+      "Calculez le nouveau loyer après révision annuelle selon l'indice IRL ou ICC publié par l'INSEE. Renseignez le loyer actuel et les deux valeurs d'indice.",
+    features: ["IRL et ICC", "Calcul instantané", "Résultat imprimable"],
+    status: "Disponible",
+    href: "/outils/calculateur-revision-loyer",
+  },
+  {
+    icon: "🧾",
+    title: "Micro-foncier vs régime réel",
+    description:
+      "Comparez les deux régimes fiscaux pour vos revenus locatifs de garages, box et caves. Simulez l'imposition selon votre TMI et vos charges réelles.",
+    features: ["Comparaison instantanée", "Déficit foncier pris en compte", "Résultat imprimable"],
+    status: "Disponible",
+    href: "/outils/simulateur-fiscalite",
+  },
+  {
     icon: "📄",
     title: "Générateur de bail",
     description:
