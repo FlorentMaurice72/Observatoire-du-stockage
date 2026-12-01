@@ -3505,6 +3505,11 @@ const logicielGestionGarageBoxComparatifContent = () => (
       Le marché des outils pour petits propriétaires de boxes et garages est en développement rapide, avec des acteurs récents et des modèles économiques variés. Avant de choisir, vérifiez les points suivants : l'outil gère-t-il correctement les contrats de droit commun (non soumis à la loi de 1989) ? Les documents générés sont-ils adaptés à la location de garages ? Les données sont-elles exportables intégralement ? Testez toujours avec un essai gratuit avant tout engagement.
     </CalloutBox>
 
+    <CalloutBox type="retenir" title="Notre recommandation">
+      L'Observatoire du Stockage utilise GestionPark pour gérer ses propres boxes. C'est l'outil que nous recommandons en priorité pour un parc de 5 à 100 unités : spécialisé garages et boxes, entièrement en français, avec un import bancaire CSV qui fait gagner un temps significatif dès la dizaine d'unités. Essai gratuit 14 jours, sans engagement.{" "}
+      <a href="https://www.gestion-park.fr/" target="_blank" rel="noopener noreferrer" className="underline font-semibold">Découvrir GestionPark →</a>
+    </CalloutBox>
+
     <div className="mt-8 pt-6 border-t border-slate-100">
       <h3 className="text-sm font-bold text-slate-700 mb-3">Sources</h3>
       <ul className="space-y-1">

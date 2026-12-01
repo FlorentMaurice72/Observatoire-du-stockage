@@ -10,7 +10,18 @@ export const metadata: Metadata = {
     "Calculateurs, checklists, modèles et guides pratiques pour analyser et gérer des espaces de stockage en France.",
 };
 
-const outils: { icon: string; title: string; description: string; features: string[]; status: string; href?: string; badge?: string }[] = [
+const outils: { icon: string; title: string; description: string; features: string[]; status: string; href?: string; badge?: string; highlight?: boolean }[] = [
+  {
+    icon: "⚙️",
+    title: "GestionPark",
+    description:
+      "Application de gestion de boxes en location : tableau de bord multi-biens, import CSV bancaire, suivi des paiements, quittances automatiques et rentabilité par bien. L'outil que nous utilisons et recommandons.",
+    features: ["Tableau de bord & KPIs", "Import CSV bancaire", "Quittances PDF automatiques"],
+    status: "Disponible",
+    href: "/outils/gestion-locative",
+    badge: "Notre application",
+    highlight: true,
+  },
   {
     icon: "🧮",
     title: "Calculateur de rentabilité",
@@ -101,16 +112,6 @@ const outils: { icon: string; title: string; description: string; features: stri
     status: "Disponible",
     href: "/outils/etat-des-lieux",
   },
-  {
-    icon: "⚙️",
-    title: "GestionPark",
-    description:
-      "Application de gestion de boxes en location : tableau de bord multi-biens, import CSV bancaire, suivi des paiements, quittances automatiques et rentabilité par bien.",
-    features: ["Tableau de bord & KPIs", "Import CSV bancaire", "Quittances PDF automatiques"],
-    status: "Disponible",
-    href: "/outils/gestion-locative",
-    badge: "Notre application",
-  },
 ];
 
 export default function OutilsPage() {
@@ -132,7 +133,7 @@ export default function OutilsPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {outils.map((outil) => {
               const card = (
-                <div key={outil.title} className={`bg-white rounded-xl border shadow-sm p-6 h-full transition-all ${outil.href ? "border-slate-200 hover:border-blue-200 hover:shadow-md" : "border-slate-100"}`}>
+                <div key={outil.title} className={`rounded-xl border shadow-sm p-6 h-full transition-all ${outil.highlight ? "bg-[#f0f4ff] border-[#1e3a5f] shadow-md ring-1 ring-[#1e3a5f]/10" : outil.href ? "bg-white border-slate-200 hover:border-blue-200 hover:shadow-md" : "bg-white border-slate-100"}`}>
                   <div className="flex items-start justify-between mb-3">
                     <span className="text-3xl">{outil.icon}</span>
                     <div className="flex items-center gap-2">
