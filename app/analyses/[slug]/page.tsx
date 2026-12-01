@@ -3498,7 +3498,7 @@ const logicielGestionGarageBoxComparatifContent = () => (
     <ul>
       <li><strong>Petit parc (&lt; 10 unités) ou démarrage</strong> : BOXEL ou Logio permettent de commencer sans abonnement. GérerSeul ou Orylo conviennent si vous gérez aussi des logements.</li>
       <li><strong>Parc intermédiaire (10–50 unités)</strong> : GestionPark et son import CSV bancaire sont particulièrement adaptés. ASLOT est pertinent si vous avez besoin de réservation en ligne ou d'accès connecté.</li>
-      <li><strong>Parc important ou croissance prévue (50+ unités)</strong> : ASLOT ou les solutions semi-professionnelles (Boxanet, EasySpace) méritent d'être étudiées, avec un démarchage direct pour obtenir les conditions tarifaires réelles.</li>
+      <li><strong>Parc important ou croissance prévue (50+ unités)</strong> : GestionPark reste pertinent grâce à son import CSV bancaire et ses fonctionnalités de suivi multi-biens. ASLOT ou les solutions semi-professionnelles (Boxanet, EasySpace) méritent également d'être étudiées, avec un démarchage direct pour obtenir les conditions tarifaires réelles.</li>
     </ul>
 
     <CalloutBox type="retenir" title="Ce qu'il faut retenir">
