@@ -7,7 +7,7 @@ interface Props {
   variant?: "large" | "compact" | "sidebar" | "articleFooter";
 }
 
-function EbookForm({ inputClass, buttonClass, successClass }: { inputClass: string; buttonClass: string; successClass: string }) {
+function EbookForm({ inputClass, buttonClass, successClass, forceCol }: { inputClass: string; buttonClass: string; successClass: string; forceCol?: boolean }) {
   const [email, setEmail] = useState("");
   const [submitted, setSubmitted] = useState(false);
 
@@ -37,7 +37,7 @@ function EbookForm({ inputClass, buttonClass, successClass }: { inputClass: stri
   }
 
   return (
-    <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-2">
+    <form onSubmit={handleSubmit} className={`flex gap-2 ${forceCol ? "flex-col" : "flex-col sm:flex-row"}`}>
       <input
         type="email"
         required
@@ -70,6 +70,7 @@ export default function EbookLeadMagnet({ variant = "large" }: Props) {
             Retour d'expérience détaillé sur la constitution d'un parc de stockage : méthode, erreurs, arbitrages.
           </p>
           <EbookForm
+            forceCol
             inputClass="w-full text-sm px-3 py-2 rounded-lg border border-blue-400 bg-white/10 text-white placeholder:text-blue-300 focus:outline-none focus:ring-2 focus:ring-blue-300"
             buttonClass="w-full text-sm font-semibold bg-white text-[#1e3a5f] px-4 py-2 rounded-lg hover:bg-blue-50 transition-colors"
             successClass="flex items-start gap-2 bg-green-50 border border-green-200 rounded-lg p-3"
