@@ -137,8 +137,7 @@ export async function POST(req: NextRequest) {
   });
 
   if (res.status === 204 || res.status === 201 || res.status === 200) {
-    // New subscriber — send welcome email (non-blocking)
-    sendWelcomeEmail(apiKey, email).catch(() => null);
+    await sendWelcomeEmail(apiKey, email);
     return NextResponse.json({ success: true });
   }
 
