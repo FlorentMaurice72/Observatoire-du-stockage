@@ -134,13 +134,20 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ success: true });
   }
 
+  const errorBody = await res.json().catch(() => ({}));
+  console.error("[newsletter] Brevo error:", res.status, JSON.stringify(errorBody));
+
   if (res.status === 400) {
-    const body = await res.json().catch(() => ({}));
-    if (body?.code === "duplicate_parameter") {
+    if (errorBody?.code === "duplicate_parameter") {
       // Already subscribed — no welcome email
       return NextResponse.json({ success: true });
     }
     return NextResponse.json({ error: "Email invalide ou déjà inscrit." }, { status: 400 });
+  }
+
+  if (res.status === 401) {
+    console.error("[newsletter] Brevo API key invalid or missing");
+    return NextResponse.json({ error: "Configuration manquante." }, { status: 500 });
   }
 
   return NextResponse.json({ error: "Une erreur est survenue. Réessayez." }, { status: 502 });
