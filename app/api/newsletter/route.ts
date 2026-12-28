@@ -85,7 +85,9 @@ async function sendWelcomeEmail(apiKey: string, toEmail: string) {
   const senderEmail = process.env.BREVO_SENDER_EMAIL ?? "newsletter@observatoire-du-stockage.fr";
   const senderName = process.env.BREVO_SENDER_NAME ?? "Observatoire du Stockage";
 
-  await fetch("https://api.brevo.com/v3/smtp/email", {
+  console.log("[welcome-email] sending to:", toEmail, "from:", senderEmail);
+
+  const res = await fetch("https://api.brevo.com/v3/smtp/email", {
     method: "POST",
     headers: {
       "api-key": apiKey,
@@ -99,7 +101,13 @@ async function sendWelcomeEmail(apiKey: string, toEmail: string) {
       htmlContent: WELCOME_HTML(toEmail),
     }),
   });
-  // Welcome email failure is non-blocking — subscription still succeeds
+
+  const body = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    console.error("[welcome-email] Brevo error:", res.status, JSON.stringify(body));
+  } else {
+    console.log("[welcome-email] sent OK, messageId:", body?.messageId);
+  }
 }
 
 export async function POST(req: NextRequest) {
