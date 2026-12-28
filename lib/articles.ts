@@ -141,7 +141,7 @@ export const articles: Article[] = [
     readingTime: 8,
     featured: false,
     tags: ["gestion", "organisation", "outils", "exploitation"],
-    image: "https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    image: "https://images.pexels.com/photos/17065813/pexels-photo-17065813.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
   },
   {
     slug: "acteurs-self-storage-france",
@@ -180,7 +180,7 @@ export const articles: Article[] = [
     readingTime: 9,
     featured: false,
     tags: ["financement", "crédit immobilier", "apport", "investissement"],
-    image: "https://images.pexels.com/photos/3305/pexels-photo-3305.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    image: "https://images.pexels.com/photos/3183126/pexels-photo-3183126.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
   },
   {
     slug: "nom-propre-societe-espaces-stockage",
@@ -453,7 +453,7 @@ export const articles: Article[] = [
     readingTime: 9,
     featured: false,
     tags: ["jurisprudence", "litige", "contentieux", "réglementation", "sinistre"],
-    image: "https://images.pexels.com/photos/277124/pexels-photo-277124.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    image: "https://images.pexels.com/photos/6077326/pexels-photo-6077326.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
   },
   {
     slug: "rentabilite-comparee-studios-garages",
@@ -466,7 +466,7 @@ export const articles: Article[] = [
     readingTime: 11,
     featured: false,
     tags: ["rentabilité", "comparaison", "studio", "patrimoine", "investissement"],
-    image: "https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    image: "https://images.pexels.com/photos/2817869/pexels-photo-2817869.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
   },
   {
     slug: "charges-recuperables-garage-locataire",
